@@ -1,0 +1,55 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    height: 100vh;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+
+  #card{
+    position: relative;
+    background-color: antiquewhite;
+    height: 400px;
+    width: 300px;
+    padding: 10px;
+    border-radius: 10px;
+    overflow: hidden;
+  }
+
+
+  #card img{
+    width: 100%;
+    height: 80%;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 10px;
+
+  }
+
+    #card h1{
+        text-align: center;
+        margin-top: 10px;
+    }
+
+    i{
+        background-image: url(https://img.freepik.com/free-vector/instagram-background-gradient-colors_23-2147819864.jpg?semt=ais_hybrid&w=740&q=80);
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-size: cover;
+        opacity: 0;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%) scale(0) rotate(-60deg);
+        font-size: 60px;
+        transition: all 0.4s cubic-bezier(.47,.53,.9,1.55);
+    
+    }
